@@ -28,3 +28,6 @@ alias tf_destroy="terraform apply -auto-approve -destroy"
 
 alias docker_psf="docker ps -a --format 'table {{.ID}}\t{{.Names}}\t{{.Status}}'"
 
+alias make_pdf="pandoc -f markdown-yaml_metadata_block+gfm_auto_identifiers --highlight-style=tango --standalone --embed-resources --css=/home/admin/.pandoc/style.css --metadata title='' --pdf-engine=weasyprint -o"
+
+alias claude=".local/bin/claude"
